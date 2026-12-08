@@ -1,0 +1,231 @@
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    background: radial-gradient(circle, #252535, #080810);
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+
+/* TITULO */
+
+
+h1 {
+    font-size: 55px;
+    letter-spacing: 12px;
+    color: #ffffff;
+    text-shadow: 0 0 20px #9d4edd;
+}
+
+
+.subtitulo {
+    color: #b45cff;
+    letter-spacing: 7px;
+    font-size: 13px;
+    margin-top: 10px;
+    margin-bottom: 45px;
+}
+
+
+/* MESA DJ */
+
+
+.mesa {
+    width: 750px;
+    min-height: 370px;
+    background: linear-gradient(145deg, #292936, #111119);
+    border: 2px solid #444454;
+    border-radius: 25px;
+    padding: 35px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.7),
+                0 0 25px rgba(157,78,221,0.2);
+}
+
+
+/* PLATO */
+
+
+.plato {
+    width: 250px;
+    height: 250px;
+    background: #080808;
+    border: 8px solid #41414c;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 20px #000;
+}
+
+
+.disco {
+    width: 210px;
+    height: 210px;
+    border-radius: 50%;
+    background: repeating-radial-gradient(
+        circle,
+        #171717 0px,
+        #171717 4px,
+        #292929 5px,
+        #171717 7px
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: girar 5s linear infinite;
+    animation-play-state: paused;
+}
+
+
+.centro {
+    width: 65px;
+    height: 65px;
+    background: linear-gradient(135deg, #9d4edd, #e63946);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 20px;
+    border: 4px solid #111;
+}
+
+
+@keyframes girar {
+    from {
+        transform: rotate(0deg);
+    }
+
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* BOTONES */
+
+
+.controles {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 220px;
+}
+
+
+.canales {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.canales span {
+    color: #aaa;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+button {
+    width: 100%;
+    padding: 17px 10px;
+    border: 1px solid #555;
+    border-radius: 8px;
+    background: #171720;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+#b:hover {
+    background: #a41635;
+    box-shadow: 0 0 20px #e63946;
+}
+
+
+#c:hover {
+    background: #173b83;
+    box-shadow: 0 0 20px #2979ff;
+}
+
+
+#y:hover {
+    background: #6622a3;
+    box-shadow: 0 0 20px #9d4edd;
+}
+
+
+button:active {
+    transform: scale(0.94);
+}
+
+
+/* ECUALIZADOR */
+
+
+.ecualizador {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    height: 90px;
+}
+
+
+.ecualizador div {
+    width: 5px;
+    height: 25px;
+    border-radius: 5px;
+    background: #b45cff;
+    box-shadow: 0 0 8px #b45cff;
+}
+
+
+/* TEXTO INFERIOR */
+
+
+.instruccion {
+    margin-top: 35px;
+    color: #888;
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+
+/* MOVIL */
+
+
+@media (max-width: 800px) {
+    .mesa {
+        width: 90%;
+        flex-direction: column;
+    }
+
+
+    h1 {
+        font-size: 35px;
+    }
+}
+
+
